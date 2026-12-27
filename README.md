@@ -13,15 +13,15 @@ InterviewIQ provides personalised mock interviews, AI-generated technical questi
 
 Core Features
 
-User Authentication and Profiles
+1.User Authentication and Profiles
 
-Personalised Interview Setup
+2.Personalised Interview Setup
 
-AI-Powered Question Generation
+3.AI-Powered Question Generation
 
-Mock Interview and Answer Evaluation
+4.Mock Interview and Answer Evaluation
 
-Performance Dashboard and Analytics
+5.Performance Dashboard and Analytics
 
 Technology Stack
 
@@ -35,6 +35,6 @@ AI Integration: Google Gemini API
 
 User Roles
 
-Student
+1.Student
 
-Admin
+2.Admin
