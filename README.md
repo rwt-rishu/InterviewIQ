@@ -26,13 +26,13 @@ Core Features
 
 Technology Stack
 
-Frontend: React.js
+1.Frontend: React.js
 
-Backend: Node.js and Express.js
+2.Backend: Node.js and Express.js
 
-Database: PostgreSQL
+3.Database: PostgreSQL
 
-AI Integration: Google Gemini API
+4.AI Integration: Google Gemini API
 
 User Roles
 
