@@ -1,6 +1,7 @@
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import Card from './components/Card.jsx'
+import Footer from './components/Footer.jsx'
 
 export default function App() {
   return (
@@ -12,6 +13,7 @@ export default function App() {
         <Card title="Answer Feedback" description="See what to improve in each answer." image="📝" action="Learn more" />
         <Card title="Progress Tracking" description="Watch your scores over time." image="📈" action="Learn more" />
       </div>
+      <Footer />
     </>
   )
 }
