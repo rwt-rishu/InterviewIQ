@@ -1,19 +1,24 @@
+import { Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar.jsx'
-import Hero from './components/Hero.jsx'
-import Card from './components/Card.jsx'
 import Footer from './components/Footer.jsx'
+import Home from './pages/Home.jsx'
+import Dashboard from './pages/Dashboard.jsx'
+import About from './pages/About.jsx'
+import Login from './pages/Login.jsx'
 
 export default function App() {
   return (
-    <>
+    <div className="flex min-h-screen flex-col">
       <Navbar />
-      <Hero />
-      <div className="grid gap-6 px-6 py-12 md:grid-cols-3 md:px-16">
-        <Card title="AI Questions" description="Questions for your role and topic." image="🤖" action="Learn more" />
-        <Card title="Answer Feedback" description="See what to improve in each answer." image="📝" action="Learn more" />
-        <Card title="Progress Tracking" description="Watch your scores over time." image="📈" action="Learn more" />
-      </div>
+      <main className="flex-1">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/login" element={<Login />} />
+        </Routes>
+      </main>
       <Footer />
-    </>
+    </div>
   )
 }
